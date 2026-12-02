@@ -1,0 +1,9 @@
+SKU,Product Name,Category,Brand,Price INR,Unit,Description
+ELEC-001,Miniature Circuit Breaker (MCB),Circuit Protection,, ,piece,Specify pole current rating and breaking capacity
+ELEC-002,Power Contactor,Switches & Relays,, ,piece,Specify coil voltage and contact configuration
+ELEC-003,Thermal Overload Relay,Switches & Relays,, ,piece,Specify current range
+ELEC-004,Inductive Proximity Sensor,Sensors & Automation,, ,piece,Specify sensing distance output and supply voltage
+ELEC-005,Electrical Wire & Cable,Wires & Cables,, ,metre,Specify conductor size insulation and length
+ELEC-006,Terminal Blocks & Connectors,Connectors,, ,piece,Specify pitch pole count and wire size
+ELEC-007,DC Regulated Power Supply,Power Supplies,, ,piece,Specify output voltage and current
+ELEC-008,Microcontroller Development Board,Development Boards,, ,piece,Specify exact board model
